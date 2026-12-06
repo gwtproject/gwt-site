@@ -100,7 +100,7 @@ public class MDTranslator {
     }
 
     int index = path.indexOf(SEPARATOR + "src" + SEPARATOR);
-    return "<a class=\"icon_editGithub\" href=\"https://github.com/gwtproject/gwt-site/edit/main/"
+    return "<a class=\"icon_editGithub\" href=\"https://github.com/gwtproject/gwt-site/edit/main/content/"
            + path.substring(index + 1).replace(SEPARATOR, "/") + "\"></a>";
   }
 
